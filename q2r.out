@@ -1,0 +1,111 @@
+
+     Program Q2R v.7.2 starts on  7Jul2026 at  0:18:25 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on     1 processors
+
+     MPI processes distributed on     1 nodes
+     1014 MiB available memory on the printing compute node when the environment starts
+
+
+  reading grid info from file TcNbC.dyn0    
+
+  reading force constants from file TcNbC.dyn1
+  Dielectric Tensor not found
+  nqs=            1
+ q=   0.00000000  0.00000000  0.00000000
+  reading force constants from file TcNbC.dyn2
+  nqs=            6
+ q=   0.00000000  0.28867514  0.00000000
+ q=  -0.00000000 -0.28867514 -0.00000000
+ q=   0.25000000 -0.14433757  0.00000000
+ q=  -0.25000000  0.14433757 -0.00000000
+ q=  -0.25000000 -0.14433757  0.00000000
+ q=   0.25000000  0.14433757 -0.00000000
+  reading force constants from file TcNbC.dyn3
+  nqs=            3
+ q=   0.00000000 -0.57735027  0.00000000
+ q=  -0.50000000  0.28867514  0.00000000
+ q=   0.50000000  0.28867514  0.00000000
+  reading force constants from file TcNbC.dyn4
+  nqs=            6
+ q=   0.25000000  0.43301270  0.00000000
+ q=  -0.25000000  0.43301270  0.00000000
+ q=   0.25000000 -0.43301270  0.00000000
+ q=  -0.50000000 -0.00000000  0.00000000
+ q=   0.50000000  0.00000000  0.00000000
+ q=  -0.25000000 -0.43301270  0.00000000
+
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 3.800000E-07
+
+   Preparing gamma for a2F 
+
+
+ Broadening =      0.005
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 5.200000E-07
+
+ Broadening =      0.010
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 3.000000E-07
+
+ Broadening =      0.015
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 2.800000E-07
+
+ Broadening =      0.020
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 2.400000E-07
+
+ Broadening =      0.025
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 2.000000E-07
+
+ Broadening =      0.030
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 1.400000E-07
+
+ Broadening =      0.035
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 1.600000E-07
+
+ Broadening =      0.040
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 1.200000E-07
+
+ Broadening =      0.045
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 1.400000E-07
+
+ Broadening =      0.050
+      q-space grid ok, #points =   16
+
+      fft-check warning: sum of imaginary terms = 1.400000E-07
+
+     Q2R          :      0.02s CPU      0.02s WALL
+
+
+   This run was terminated on:   0:18:25   7Jul2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

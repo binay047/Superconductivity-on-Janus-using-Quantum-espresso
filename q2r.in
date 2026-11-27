@@ -1,0 +1,7 @@
+&input
+  fildyn = 'TcNbC.dyn'
+  zasr = 'crystal'
+  flfrc = 'TcNbC_k331.fc'
+  la2F = .true.
+/
+

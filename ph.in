@@ -1,0 +1,17 @@
+&inputph
+    prefix = "ai"
+    outdir = "out"
+    recover = .true.
+    tr2_ph = 1.0d-14
+    ldisp = .true.
+    trans = .true.
+    fildvscf = 'pbdv'
+    alpha_mix = 0.4
+    electron_phonon = 'interpolated'
+    el_ph_sigma = 0.005
+    el_ph_nsigma = 10
+    nq1 = 4
+    nq2 = 4
+    nq3 = 1
+    fildyn = 'TcNbC.dyn'
+/

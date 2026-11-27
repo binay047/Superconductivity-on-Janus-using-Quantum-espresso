@@ -1,0 +1,47 @@
+&CONTROL
+  calculation = 'scf'
+  etot_conv_thr = 1.0000000000d-06
+  forc_conv_thr = 5.0000000000d-06
+  outdir = './out/'
+  prefix = 'ai'
+  pseudo_dir = './pseudo/'
+ ! tprnfor = .true.
+ ! tstress = .true.
+  verbosity = 'high'
+/
+&SYSTEM
+  ibrav = 0
+  nat = 3
+  ntyp = 3
+  ecutwfc = 90
+  nbnd    = 40
+  ecutrho = 540
+  occupations = 'smearing'
+  smearing = "methfessel-paxton"
+  degauss = 0.02                    
+  assume_isolated = '2D'
+ !la2f = .true.
+/
+&ELECTRONS
+  conv_thr = 1.0000000000d-12
+  electron_maxstep = 300
+  mixing_beta = 3.0000000000d-01
+/
+ATOMIC_SPECIES
+ C   12.0107  C_ONCV_PBE-1.0.upf
+ Tc  98.0000  Tc_ONCV_PBE-1.0.upf
+ Nb  92.9064  Nb_ONCV_PBE-1.0.upf
+
+ATOMIC_POSITIONS (crystal)
+Tc               0.3333333141        0.6666666281        0.5657457753
+C                0.0000000000        0.0000000000        0.5048453545
+Nb               0.3333333141        0.6666666281        0.4294088703
+
+K_POINTS automatic
+ 18 18 1 0 0 0
+
+CELL_PARAMETERS (angstrom)
+   2.866048137   0.000000000   0.000000000
+  -1.433024069   2.482070495   0.000000000
+   0.000000000   0.000000000  20.000000000
+
